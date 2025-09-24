@@ -10,7 +10,7 @@ for( y = 0; y < gridSize; y++){
         row.push('wall');
     }
     else {
-        row.push('emty');
+        row.push('empty');
         }
     }
 
@@ -26,14 +26,19 @@ function drawGrid(){
         for(let x = 0; x < gridSize; x++){
             const cell = document.createElement('div');
             cell.classList.add('cell'); 
-        }
+
             if(grid[y][x] === 'wall') 
                 {cell.classList.add('wall'); }
             if(playerPos.x === x && playerPos.y ===y){
                 cell.classList.add('player')
+         }
+          gridElement.appendChild(cell)      
         }
+
+        
     }
     
-gridElement.appendChild(cell)
+
 }
 drawGrid()
+
