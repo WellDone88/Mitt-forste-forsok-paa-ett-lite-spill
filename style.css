@@ -18,5 +18,6 @@
 }
 
 .player{
-    background: green;
+    background-image: url(Link_Foran_ser_til_hyre.png);
+    background-size: cover;
 }
